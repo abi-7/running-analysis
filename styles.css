@@ -1,0 +1,201 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,600;1,400&display=swap');
+
+/* ── Base ── */
+html, body, [class*="css"] {
+    font-family: 'Inter', sans-serif;
+    background-color: #FFFFFF;
+    color: #1a1a1a;
+}
+
+/* removes extra padding and spacing issues around H1, HR, and the first paragraph */
+.main h1 {
+    margin-bottom: -0.8px !important; 
+    margin-top: 0rem !important; 
+    padding-top: 0rem !important;
+    line-height: 1.1 !important;
+}
+.main hr {
+    margin-top: 0rem !important; 
+    margin-bottom: 1rem !important;
+}
+.main p:first-of-type {
+    margin-bottom: 0.2rem !important;
+}
+.main .block-container {
+    max-width: 900px !important; 
+    padding-top: 0rem !important; 
+    padding-bottom: 0rem !important;
+}
+.main h2 {
+    margin-top: -0.5rem !important; 
+    margin-bottom: 0rem !important;
+    padding-top: 0.5rem !important;
+}
+
+[data-testid="stHeader"] {
+    display: none !important; 
+}
+
+/* Removes the ability for users to collapse the navigation */
+#MainMenu, footer, header, [data-testid="sidebar-button"] {
+    display: none !important;
+    visibility: hidden!important;
+}
+
+/* ── Content Components ── */
+.chapter-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #9ca3af;
+    margin-bottom: 0.5rem;
+}
+
+.callout {
+    background-color: #f7f7f5;
+    border-left: 3px solid #1a1a1a;
+    border-radius: 4px;
+    padding: 1.25rem;
+    margin: 1.5rem 0;
+    font-size: 1rem;
+    color: #374151;
+}
+
+.finding {
+    background: #f7f7f5;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.finding-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #9ca3af;
+    margin-bottom: 0.5rem;
+}
+
+/* ── Stat Cards ── */
+.stat-row {
+    display: flex;
+    gap: 12px;
+    margin: 2rem 0;
+}
+
+.stat-card {
+    flex: 1;
+    background: #f7f7f5;
+    border-radius: 8px;
+    padding: 1.5rem 1rem;
+    text-align: center;
+}
+
+.stat-number {
+    font-family: 'Lora', serif;
+    font-size: 2.2rem;
+    font-weight: 600;
+    color: #1a1a1a;
+    display: block;
+    line-height: 1;
+}
+
+.stat-label {
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #6b6b6b;
+    margin-top: 0.5rem;
+    display: block;
+}
+
+/* ── Sidebar ── */
+[data-testid="stSidebar"] {
+    min-width: 340px !important; 
+    max-width: 340px !important;
+    background-color: #F8FBFF;
+    border-right: 1px solid #E0E7FF;
+}
+
+[data-testid="stSidebarContent"] {
+    width: 340px !important;
+    padding-top: 0rem !important; 
+}
+[data-testid="stSidebarContent"] > div:first-child {
+    padding-top: 0px !important; 
+}
+
+[data-testid="stSidebar"] h1 {
+    font-family: 'Lora', serif !important;
+    font-size: 2.1rem !important;
+    color: #1a1a1a !important;
+    margin-top: -2.5px !important;
+    margin-bottom: 0px !important; 
+    padding-bottom: 0.2rem !important;
+}
+
+[data-testid="stSidebar"] hr {
+    margin-top: 0.3rem !important;
+    margin-bottom: 0.3rem !important;
+}
+
+[data-testid="stSidebar"] h2 {
+    font-family: 'Inter', sans-serif !important;
+    font-size: 1.15rem !important;
+    font-weight: 600 !important;
+    color: #374151 !important;
+    border-bottom: none !important;
+    margin-top: 0.4rem !important; 
+    margin-bottom: 0px !important;
+    padding: 0.4rem 0.8rem !important;
+    border-radius: 8px;
+}
+
+[data-testid="stSidebar"] .stCaption {
+    font-size: 0.9rem !important;
+    margin-top: -0.1rem !important;
+    margin-bottom: 0.8rem !important;
+    padding-left: 0.8rem !important;
+}
+
+[data-testid="stSidebar"] b {
+    font-weight: 600;
+    color: #374151;
+}
+
+[data-testid="stSidebar"] div[style*="line-height: 2"] {
+    font-family: 'Inter', sans-serif !important;
+    font-size: 0.85rem !important;
+    color: #6b7280;
+    padding-left: 0.8rem;
+    line-height: 1.8 !important; 
+    margin-top: -0.2rem !important;
+    padding-bottom: 0px !important;
+}
+
+/* ── UI Components ── */
+[data-testid="stMetric"] {
+    background-color: #F8FBFF !important;
+    padding: 20px !important;
+    border-radius: 12px !important;
+    border: 1px solid #E0E7FF !important;
+    border-left: 6px solid #A2D2FF !important;
+}
+
+.stTable {
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #E0E7FF;
+}
+
+.stTable th {
+    background-color: #F8FBFF !important;
+    font-family: 'Inter', sans-serif !important;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+    color: #6B7280;
+}

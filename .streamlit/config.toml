@@ -1,0 +1,12 @@
+[ui]
+sidebarWidth = 1000
+
+[theme]
+primaryColor = "#A2D2FF"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F0F2F6"
+textColor = "#262730"
+font = "sans serif"
+
+[server]
+wideMode = true
