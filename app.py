@@ -276,15 +276,15 @@ st.markdown(f"""
 """, unsafe_allow_html=True)
 
 # comparison table
-st.subheader("The Comparison: Weeks 1-3 vs. Weeks 6-8")
+st.subheader("The Comparison: First 5 Runs vs. Last 5 Runs")
 weeks = sorted(strava_df['week'].unique())
-first_p = strava_df[strava_df['week'].isin(weeks[:3])]
-last_p = strava_df[strava_df['week'].isin(weeks[-3:])]
+first_p = strava_df.sort_values('Activity Date').head(5)
+last_p = strava_df.sort_values('Activity Date').tail(5)
 
 comparison_df = pd.DataFrame({
     "Metric": ["Avg Pace (min/km)", "Avg Heart Rate (bpm)"],
-    "Start (Wks 1-3)": [f"{first_p['Pace'].mean():.2f}", f"{int(first_p['Average Heart Rate'].mean())}"],
-    "Finish (Wks 6-8)": [f"{last_p['Pace'].mean():.2f}", f"{int(last_p['Average Heart Rate'].mean())}"]
+    "Start": [f"{first_p['Pace'].mean():.2f}", f"{int(first_p['Average Heart Rate'].mean())}"],
+    "Finish": [f"{last_p['Pace'].mean():.2f}", f"{int(last_p['Average Heart Rate'].mean())}"]
 })
 st.table(comparison_df)
 
@@ -297,7 +297,7 @@ st.markdown("""
     <p><strong>+6.3% aerobic efficiency, 
     21 seconds shaved off my average pace per km, and a +22.6% improvement in HRV.</strong> </p>
     <p>The comparison table is almost <em>annoyingly</em> clean. Heart rate stayed basically the same, 
-    170 bpm down to 169, while pace improved from 6.14 to 5.99 min/km. (pretty proud of the pace improvement honestly since that was one of my goals) </p>
+    172 bpm down to 171, while pace improved from 6.42 to 6.07 min/km. (pretty proud of the pace improvement honestly since that was one of my goals) </p>
     <p>This data analysis process taught me that one bpm difference with a faster pace is exactly what efficiency looks like in practice. </p>
     <p>Eight weeks ago I was a person who said she was going to start training for a 10k maybe even a half-marathon in the future. 
     Now I have a dataset that proves she actually did. 
